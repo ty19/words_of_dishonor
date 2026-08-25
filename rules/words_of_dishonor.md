@@ -4,7 +4,7 @@
 
 Players compete to create the highest-scoring word from their available letters, then wager on the strength of their words.
 
-The player with the highest-scoring valid word wins the main pot. In addition, players can make bold claims about their words to misdirect other players. But be careful\! If another player suspects the claim is false, they can challenge the claim.
+The player with the highest-scoring word that survives any challenge wins the main pot. Players reveal information about their words when they bet and may attempt to pass off convincing phony words as real ones.
 
 The game rewards both **knowledge of obscure words** and **bluffing**.
 
@@ -12,7 +12,7 @@ The game rewards both **knowledge of obscure words** and **bluffing**.
 
 ## 2.1 First Round
 
-Each player is dealt **7 letter cards** face down. Each player also has access to one wild letter card by default.
+Each player is dealt **7 letter cards**: **4 face up** where all players can see them and **3 face down** where only the player who received them can see them. Each player also has access to one wild letter card by default. The wild remains face down.
 
 After receiving their cards, players have **1 minute** to consider their available letters and think of words that can be formed. Players do not have to commit to a word yet.
 
@@ -41,46 +41,53 @@ A player forms **QUIZ** using physical Q, U, I, and Z cards.
 
 ## 2.2 Discard and Redraw
 
-After time is up, players choose any number of the 7 cards that were dealt to them to discard face down. Players then draw the same number of cards from the deck, until they have 7 letter cards (8 total cards including the default wild card).
+After time is up, each player simultaneously chooses up to **3** of the 7 cards they were dealt to discard. Face-up cards that are discarded remain face up, while face-down cards are discarded without being revealed.
+
+Players then draw the same number of replacement cards from the deck, returning their hands to 7 letter cards. All replacement cards are dealt face down, even when they replace cards that were face up. Including the default wild card, each player once again has 8 available cards.
 
 If the draw deck is exhausted, shuffle the discarded cards to create a new draw deck.
 
 ## 2.3 Final Word Construction
 
-After drawing replacement cards, players have another **2 minutes** to construct their final word. Players must spell their final word by placing their cards face down in front of them. This cannot be changed for the remainder of the hand.
+After drawing replacement cards, players have another **2 minutes** to construct their final word. Players spell their final word by arranging the cards they use in order in front of them. Each final word must include at least **one of the player's face-up letter cards**.
 
-## 2.4 Claims
+Cards retain their orientations when placed into a word: face-up cards remain face up, and face-down cards and replacement cards remain face down. Unused face-up cards remain visible beside the word, while unused face-down cards remain concealed. Once a player has arranged their final word, its cards and their order cannot be changed for the remainder of the hand.
 
-When a player has locked in their final word, they may make a claim about their word.
+## 2.4 No-Limit Betting
 
-Examples include:
+After all players have locked their words, each player places the agreed ante into the main pot. One round of betting then begins with the player to the dealer's left. The dealer marker moves clockwise after each hand.
 
-* “My word is worth 35 points.”  
-* “My word contains a Z.”  
-* “My word starts with QU.”  
-* “My word ends in ING.”
+There is no maximum bet or raise other than the number of chips a player possesses. Each player may bet or raise only once during the hand. A player who has already bet or raised may subsequently call or fold, but may not raise again.
 
-When making a claim, the player must take at least one chip on their claim.
+On their turn, a player takes one of the following actions:
 
-In clockwise order starting from the player who made the claim, other players may challenge the claim by matching the claim stake. This creates a side pot specific to the claim which is resolved separately from the main pot in the Showdown phase. If the claim turns out to be correct, the player who made the claim receives the entire pot. If the claim turns out to be false, the pot is split equally between all challengers, with any remainder going to the first person who challenged the claim.
+* **Check:** If no wager is outstanding, the player wagers nothing and reveals nothing. A player who checks may still bet or raise if the action returns to them after another player bets.
+* **Bet:** If no wager is outstanding, the player places any positive number of their chips into the main pot.
+* **Call:** The player contributes enough chips to match the current wager.
+* **Raise:** The player first contributes enough chips to call the current wager, then increases the wager by any positive number of chips.
+* **Fold:** The player gives up any chance to win the main pot and does not reveal any additional cards.
 
-**Example**
+Betting, calling, and raising do not cause any additional letter cards to be revealed. A player who does not possess enough chips to fully call the current wager must fold.
 
-Alice claims that her word starts with a QUZ, and wagers 10 chips with her claim.
+The betting round ends when all players who have not folded have contributed the same number of chips and nobody can or chooses to raise. If every player checks, the round ends without any additional chips entering the pot.
 
-The next player, Bob, does not believe her and wagers 10 chips against Alice’s claim.
+If every player except one folds, the remaining player wins the main pot without revealing the rest of their word or proving that it is valid.
 
-The next player, Alice, follows suit and also wagers 10 chips against Alice’s claim.
+### **Betting Example**
 
-At the showdown phase, Alice reveals that her word was QUIZ, and the claim was false. The pot has 30 total chips and Bob and Alice split the pot, each receiving 15\.
+Alice, Bob, and Carla each ante 1 chip, creating a 3-chip starting pot.
 
-## 2.5 Showdown Betting
+Alice bets 6 chips. Bob calls by contributing 6 chips. Carla raises by 9 chips: she contributes 6 chips to call Alice's wager, then adds 9 chips for the raise. The current wager is now 15 chips.
 
-After each player has had a chance to make a claim and challenge, the final showdown round begins. Each player may choose to check, raise, or fold their hand according to regular poker rules.
+Alice has already used her one bet, so she may only call or fold. She calls by adding 9 chips. Bob has not yet bet or raised, so he could raise, but instead he calls by adding 9 chips.
 
-Folding a hand prevents a player from winning the main pot, but any active side pots from claims remain active.
+All three active players have now contributed 15 chips and the betting round ends. Including the antes, the main pot contains 48 chips. Because Carla was the last player to bet or raise, she reveals first at showdown. No additional letter cards were revealed during betting.
 
-After betting, the last person to raise must reveal their word and the word score. Another player may challenge the validity of that player’s word by wagering a number of chips equal to the **number of letters in that word**.
+## 2.5 Showdown and Word Challenges
+
+After betting, the last person to bet or raise reveals their complete word and announces its score. If every player checked, the first player to the dealer's left who has not folded reveals first.
+
+After a word is revealed, another player who has not folded may challenge its validity by wagering a number of chips equal to the **number of letters in that word**. The challenge must be offered and resolved before the next player decides whether to reveal or concede.
 
 ### **Successful Challenge**
 
@@ -96,13 +103,11 @@ If the challenged word is valid:
 * The challenger pays the challenge cost to the player whose word was challenged.  
 * The challenged word remains eligible to win the main pot.
 
-Once a word has been challenged, it cannot be challenged again, regardless of whether the challenge succeeds or fails. If all players decline to challenge, the word may not be challenged for the remainder of the hand.
+Once a word has been challenged, it cannot be challenged again, regardless of whether the challenge succeeds or fails. If all eligible players decline to challenge, the word stands for the remainder of the hand, even if it is discovered later that the word was invalid.
 
-After a word is challenged or all other players decline to challenge, play proceeds to the next player in clockwise order who has not yet folded. They may either reveal a higher-scoring word in their hand or may choose to concede without revealing their hand.
+After a word survives a challenge, is disqualified, or goes unchallenged, play proceeds clockwise to the next player who has not folded. That player may reveal a word whose score ties or exceeds the current highest eligible score, or concede without revealing the rest of their word. Each newly revealed word may be challenged immediately using the same procedure.
 
 After all players have either revealed or conceded, the main pot is awarded to the player with the **highest-scoring word that has not been successfully challenged**. If two or more players have valid words with the same final score, the main pot is divided equally among the tied players.
-
-Once the main pot has been awarded, any players with actively challenged claims then reveal their words and resolve the earlier claims.
 
 ### **Example**
 
@@ -113,4 +118,3 @@ Bob does not recognize the word and wagers 8 chips to challenge Alice’s word.
 If **ZYMURGIC** is accepted by the agreed-upon dictionary, the word is valid and Alice takes 8 chips from Bob.
 
 If it is not accepted, the word is invalid and Alice can no longer win the main pot.
-
