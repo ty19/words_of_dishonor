@@ -1,0 +1,47 @@
+{
+  "dictionary": {
+    "path": "../../resources/dictionary.txt"
+  },
+  "analysis": {
+    "word_length": 8
+  },
+  "hand": {
+    "dealt_cards": 7,
+    "default_wilds": 1
+  },
+  "deck": {
+    "wilds": 2,
+    "letters": [
+      {"letter": "A", "count": 4, "value": 1},
+      {"letter": "B", "count": 1, "value": 2},
+      {"letter": "C", "count": 1, "value": 2},
+      {"letter": "D", "count": 2, "value": 1},
+      {"letter": "E", "count": 6, "value": 1},
+      {"letter": "F", "count": 1, "value": 2},
+      {"letter": "G", "count": 2, "value": 1},
+      {"letter": "H", "count": 1, "value": 2},
+      {"letter": "I", "count": 4, "value": 1},
+      {"letter": "J", "count": 1, "value": 4},
+      {"letter": "K", "count": 1, "value": 3},
+      {"letter": "L", "count": 2, "value": 1},
+      {"letter": "M", "count": 1, "value": 2},
+      {"letter": "N", "count": 3, "value": 1},
+      {"letter": "O", "count": 4, "value": 1},
+      {"letter": "P", "count": 1, "value": 2},
+      {"letter": "Q", "count": 1, "value": 5},
+      {"letter": "R", "count": 3, "value": 1},
+      {"letter": "S", "count": 2, "value": 1},
+      {"letter": "T", "count": 3, "value": 1},
+      {"letter": "U", "count": 2, "value": 1},
+      {"letter": "V", "count": 1, "value": 2},
+      {"letter": "W", "count": 1, "value": 2},
+      {"letter": "X", "count": 1, "value": 4},
+      {"letter": "Y", "count": 1, "value": 2},
+      {"letter": "Z", "count": 1, "value": 5}
+    ]
+  },
+  "scoring": {
+    "length_points_per_letter": 1
+  }
+}
+
